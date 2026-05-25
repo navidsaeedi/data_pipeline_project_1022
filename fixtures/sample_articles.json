@@ -1,0 +1,20 @@
+[
+  {
+    "id": "fixture-001",
+    "title": "Global markets react to central bank policy shift",
+    "body": "Major indices moved sharply after policymakers signaled a slower pace of rate adjustments. Analysts expect volatility in bond and equity markets over the next quarter.",
+    "metadata": {"region": "global", "topic": "markets"}
+  },
+  {
+    "id": "fixture-002",
+    "title": "New cybersecurity framework adopted by enterprise consortium",
+    "body": "A coalition of technology firms released an open standard for supply-chain security audits. Early adopters report reduced incident response times.",
+    "metadata": {"region": "global", "topic": "technology"}
+  },
+  {
+    "id": "fixture-003",
+    "title": "Regional summit addresses cross-border infrastructure",
+    "body": "Delegates agreed on a phased funding model for energy and transport links. Implementation timelines vary by member state.",
+    "metadata": {"region": "emea", "topic": "policy"}
+  }
+]
